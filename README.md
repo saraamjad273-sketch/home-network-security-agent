@@ -49,6 +49,16 @@ This project demonstrates **agentic pipelines**: sensing, analyzing, reasoning, 
 
 ## Installation
 
+Install Python dependencies:
+
+pip3 install python-nmap
+
+
+Ensure Nmap is installed on your system. For macOS:
+
+brew install nmap
+
+
 1. Clone the repository:
 
 ```bash
